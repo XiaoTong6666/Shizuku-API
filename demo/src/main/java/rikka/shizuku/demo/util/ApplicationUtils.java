@@ -17,8 +17,7 @@ public class ApplicationUtils {
     }
 
     public static String getProcessName() {
-        if (Build.VERSION.SDK_INT >= 28)
-            return Application.getProcessName();
+        if (Build.VERSION.SDK_INT >= 28) return Application.getProcessName();
         else {
             return ActivityThread.currentProcessName();
         }

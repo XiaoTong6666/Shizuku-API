@@ -4,9 +4,7 @@ import android.app.Application;
 import android.content.Context;
 import android.os.Build;
 import android.util.Log;
-
 import org.lsposed.hiddenapibypass.LSPass;
-
 import rikka.shizuku.ShizukuProvider;
 import rikka.shizuku.demo.util.ApplicationUtils;
 import rikka.sui.Sui;
@@ -48,6 +46,8 @@ public class DemoApplication extends Application {
         }
         ApplicationUtils.setApplication(this);
 
-        Log.d("ShizukuSample", getClass().getSimpleName() + " attachBaseContext | Process=" + ApplicationUtils.getProcessName());
+        Log.d(
+                "ShizukuSample",
+                getClass().getSimpleName() + " attachBaseContext | Process=" + ApplicationUtils.getProcessName());
     }
 }
