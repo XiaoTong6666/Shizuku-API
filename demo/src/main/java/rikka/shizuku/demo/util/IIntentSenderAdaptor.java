@@ -11,12 +11,25 @@ public abstract class IIntentSenderAdaptor extends IIntentSender.Stub {
     public abstract void send(Intent intent);
 
     @Override
-    public void send(int code, Intent intent, String resolvedType, IIntentReceiver finishedReceiver, String requiredPermission, Bundle options) {
+    public void send(
+            int code,
+            Intent intent,
+            String resolvedType,
+            IIntentReceiver finishedReceiver,
+            String requiredPermission,
+            Bundle options) {
         send(intent);
     }
 
     @Override
-    public void send(int code, Intent intent, String resolvedType, IBinder whitelistToken, IIntentReceiver finishedReceiver, String requiredPermission, Bundle options) {
+    public void send(
+            int code,
+            Intent intent,
+            String resolvedType,
+            IBinder whitelistToken,
+            IIntentReceiver finishedReceiver,
+            String requiredPermission,
+            Bundle options) {
         send(intent);
     }
 }

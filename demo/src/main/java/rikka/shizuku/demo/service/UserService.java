@@ -4,9 +4,7 @@ import android.content.Context;
 import android.os.RemoteException;
 import android.system.Os;
 import android.util.Log;
-
 import androidx.annotation.Keep;
-
 import rikka.shizuku.demo.IUserService;
 
 public class UserService extends IUserService.Stub {
@@ -47,8 +45,7 @@ public class UserService extends IUserService.Stub {
 
     @Override
     public String doSomething() throws RemoteException {
-        return "pid=" + Os.getpid() + ", uid=" + Os.getuid() +
-                ", context=" + getContext() + ", " + stringFromJNI();
+        return "pid=" + Os.getpid() + ", uid=" + Os.getuid() + ", context=" + getContext() + ", " + stringFromJNI();
     }
 
     static {
