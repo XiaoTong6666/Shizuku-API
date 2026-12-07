@@ -1,6 +1,6 @@
 [versions]
 agp = "9.5.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 androidx-annotation = "1.11.0"
 androidx-core = "1.19.1"
 parcelablelist = "2.0.1"
